@@ -139,7 +139,7 @@ export const about: AboutParagraph[] = [
   {
     segments: [
       {
-        text: 'Tú defines el objetivo de negocio; yo me encargo de la tecnología para lograrlo.',
+        text: 'Tú lo imaginas; yo lo hago real.',
       },
     ],
     variant: 'accent',
