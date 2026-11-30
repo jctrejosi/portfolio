@@ -140,6 +140,13 @@ export const about: AboutParagraph[] = [
   {
     segments: [
       {
+        text: 'Acompaño cada proyecto desde el análisis de las necesidades hasta su puesta en marcha, incluyendo desarrollo, despliegue y soporte. Busco que cada solución sea funcional, fácil de mantener y que se adapte al ritmo de trabajo de la empresa.',
+      },
+    ],
+  },
+  {
+    segments: [
+      {
         text: 'Tú lo imaginas; yo lo hago real.',
       },
     ],
@@ -149,13 +156,6 @@ export const about: AboutParagraph[] = [
     segments: [
       {
         text: 'Más allá de este script ajustado con IA, me gustan las matemáticas, la estadística y sobre todo el arte; me gusta capturar la esencia de las ideas y crear una solución tecnológica que se adapte a tus necesidades.',
-      },
-    ],
-  },
-  {
-    segments: [
-      {
-        text: 'Trabajo con procesos claros, entregas medibles y acompañamiento después del lanzamiento: análisis, desarrollo, despliegue y soporte, para que tu operación no se detenga.',
       },
     ],
   },
