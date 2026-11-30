@@ -609,6 +609,7 @@ video {
 }
 
 .about-accent {
+  font-style: italic;
   font-weight: 500;
   color: var(--title-color);
 }
