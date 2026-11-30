@@ -1115,6 +1115,27 @@ video {
   color: var(--slate-500);
 }
 
+.project-fallback {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+  justify-items: start;
+}
+
+.project-fallback-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--surface-border-color);
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.project-fallback-text {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
 /* La flecha de las tarjetas reacciona al hover/foco de toda la card. */
 .list-item:hover .item-title .link-icon,
 .list-item:focus-within .item-title .link-icon {

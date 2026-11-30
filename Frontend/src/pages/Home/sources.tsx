@@ -300,6 +300,8 @@ export type Project = {
   image: string
   url: string
   description: string
+  /** false cuando el sitio bloquea la incrustación (X-Frame-Options/CSP). */
+  embed?: boolean
 }
 
 export const projects: Project[] = [
@@ -308,6 +310,7 @@ export const projects: Project[] = [
     type: 'Plataforma b2b',
     image: asec,
     url: 'https://arandasoft.com/productos/aranda-security-compliance/',
+    embed: false,
     description:
       'Plataforma B2B para gestionar el cumplimiento en seguridad de la información: auditorías, riesgos, controles y dispositivos de TI, con el fin de demostrar y mantener el cumplimiento normativo.',
   },
@@ -324,6 +327,7 @@ export const projects: Project[] = [
     type: 'Bots de WhatsApp',
     image: daisy_bots,
     url: 'https://bot-platform.jcti.xyz',
+    embed: false,
     description:
       'Plataforma para crear y operar bots de WhatsApp: panel web, API y webhooks para automatizar conversaciones, atención al cliente y flujos de mensajería.',
   },
@@ -340,6 +344,7 @@ export const projects: Project[] = [
     type: 'Reservas y operación',
     image: punto_c,
     url: 'https://restaurante.jcti.xyz',
+    embed: false,
     description:
       'Sistema para restaurantes: carta digital, reservas de mesa y pedidos, con paneles de cocina, meseros y administración sincronizados en tiempo real.',
   },
@@ -348,6 +353,7 @@ export const projects: Project[] = [
     type: 'Analítica y campañas',
     image: crm,
     url: 'https://crm.jcti.xyz',
+    embed: false,
     description:
       'CRM con panel de clientes, analítica y campañas; la IA redacta y explica las campañas y alimenta modelos de clustering, propensión y uplift.',
   },
@@ -372,6 +378,7 @@ export const projects: Project[] = [
     type: 'Plataforma de reservas',
     image: bq_hotels,
     url: 'https://www.bqhoteles.com/es/',
+    embed: false,
     description:
       'Web de reservas para hotel con landings por sección (habitaciones, ofertas y servicios) y un flujo de reserva integrado para consultar disponibilidad y tarifas.',
   },
@@ -380,6 +387,7 @@ export const projects: Project[] = [
     type: 'ERP y contabilidad',
     image: contabdsi,
     url: 'https://finances.jcti.xyz',
+    embed: false,
     description:
       'ERP contable para la gestión financiera: plan de cuentas, terceros y compañías, con asistente contable de IA y migración gradual desde el sistema heredado.',
   },

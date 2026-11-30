@@ -10,7 +10,7 @@ type ProjectModalProps = {
 }
 
 export const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
-  const { name, url, type, description } = project
+  const { name, url, type, description, image, embed = true } = project
   const dialogRef = useRef<HTMLDivElement>(null)
   const closeRef = useRef<HTMLButtonElement>(null)
 
@@ -104,14 +104,39 @@ export const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
           {description}
         </p>
 
-        <div className="project-frame-wrap">
-          <iframe className="project-frame" src={url} title={`Sitio de ${name}`} />
-        </div>
+        {embed ? (
+          <div className="project-frame-wrap">
+            <iframe className="project-frame" src={url} title={`Sitio de ${name}`} />
+          </div>
+        ) : (
+          <div className="project-fallback">
+            <img
+              className="project-fallback-image"
+              src={image}
+              alt={`Captura de ${name}`}
+            />
+            <p className="project-fallback-text">
+              {name} no permite mostrarse dentro de otra página por seguridad. Ábrelo
+              en una pestaña nueva para interactuar con el sitio.
+            </p>
+            <a
+              className="button button--primary"
+              href={url}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Abrir {name}
+              <ArrowUpRightIcon className="button-icon" />
+            </a>
+          </div>
+        )}
 
-        <p className="project-frame-note">
-          Algunos sitios bloquean la incrustación. Si no carga aquí, usa “Abrir en nueva
-          pestaña”.
-        </p>
+        {embed && (
+          <p className="project-frame-note">
+            Algunos sitios bloquean la incrustación. Si no carga aquí, usa “Abrir en
+            nueva pestaña”.
+          </p>
+        )}
       </div>
     </div>,
     document.body
