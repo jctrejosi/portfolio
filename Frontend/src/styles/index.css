@@ -373,6 +373,21 @@ video {
     clip-path: inset(50%);
     white-space: nowrap;
   }
+
+  /* Excepción: Servicios mantiene su título visible sobre las tarjetas. */
+  .section--services .section-heading {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 1.25rem;
+    padding: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    background: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 /* ------------------------------------------------------------------

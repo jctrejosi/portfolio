@@ -10,7 +10,7 @@ export const Expertise = () => {
   const closeModal = useCallback(() => setActiveService(null), [])
 
   return (
-    <Section {...sections.expertise}>
+    <Section {...sections.expertise} className="section--services">
       <ul className="list">
         {expertise.map((service) => {
           const { Icon, title, description } = service
