@@ -361,6 +361,14 @@ export const projects: Project[] = [
       'Plataforma de respuesta a sismos: mapa colaborativo de reportes de daños, necesidades y ofrecimientos, con envío por app, SMS y voz, deduplicación con IA y nodos ESP32 que operan sin conexión.',
   },
   {
+    name: 'BQ hotels',
+    type: 'Plataforma de reservas',
+    image: bq_hotels,
+    url: 'https://www.bqhoteles.com/es/',
+    description:
+      'Web de reservas para hotel con landings por sección (habitaciones, ofertas y servicios) y un flujo de reserva integrado para consultar disponibilidad y tarifas.',
+  },
+  {
     name: 'ERP contable',
     type: 'ERP y contabilidad',
     image: contabdsi,
