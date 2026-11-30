@@ -52,14 +52,14 @@ export const Header = () => {
     <header className="header">
       <div>
         <div className="header-brand">
+          <h1 className="header-name">
+            <Link to="/">{profile.name}</Link>
+          </h1>
           <img
             className="header-logo"
             src={logoUnal}
             alt="Universidad Nacional de Colombia"
           />
-          <h1 className="header-name">
-            <Link to="/">{profile.name}</Link>
-          </h1>
         </div>
         <h2 className="header-role">{profile.role}</h2>
         <p className="header-tagline">{profile.tagline}</p>
