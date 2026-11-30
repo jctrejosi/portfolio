@@ -33,7 +33,7 @@ export const Expertise = () => {
               </div>
               <button
                 type="button"
-                className="service-card-button"
+                className="card-button"
                 aria-label={`Ver más sobre ${title}`}
                 aria-haspopup="dialog"
                 onClick={() => setActiveService(service)}

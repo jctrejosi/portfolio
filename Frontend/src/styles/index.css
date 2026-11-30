@@ -374,8 +374,9 @@ video {
     white-space: nowrap;
   }
 
-  /* Excepción: Servicios mantiene su título visible sobre las tarjetas. */
-  .section--services .section-heading {
+  /* Excepción: Servicios y Proyectos mantienen su título visible. */
+  .section--services .section-heading,
+  .section--projects .section-heading {
     position: static;
     width: auto;
     height: auto;
@@ -823,7 +824,7 @@ video {
   color: var(--accent-color);
 }
 
-.service-card-button {
+.card-button {
   position: absolute;
   inset: 0;
   z-index: 2;
@@ -1056,6 +1057,68 @@ video {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ------------------------------------------------------------------
+   Project modal
+------------------------------------------------------------------ */
+
+.modal--project {
+  max-width: 68rem;
+  padding: 1.25rem;
+}
+
+.project-modal-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.project-modal-title {
+  margin-top: 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--title-color);
+}
+
+.project-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.project-frame-wrap {
+  margin-top: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--surface-border-color);
+  border-radius: var(--radius);
+  background-color: #fff;
+}
+
+.project-frame {
+  display: block;
+  width: 100%;
+  height: 65vh;
+  min-height: 360px;
+  border: 0;
+  background-color: #fff;
+}
+
+.project-frame-note {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--slate-500);
+}
+
+/* La flecha de las tarjetas reacciona al hover/foco de toda la card. */
+.list-item:hover .item-title .link-icon,
+.list-item:focus-within .item-title .link-icon {
+  transform: translate(0.25rem, -0.25rem);
 }
 
 /* ------------------------------------------------------------------
