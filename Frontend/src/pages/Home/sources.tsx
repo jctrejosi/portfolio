@@ -22,6 +22,7 @@ import logoRoiback from '@/assets/images/logo-roiback.svg'
 import asec from '@/assets/images/projects/asec.png'
 import bq_hotels from '@/assets/images/projects/bq.png'
 import clothing from '@/assets/images/projects/clothing.png'
+import contabdsi from '@/assets/images/projects/contabdsi.png'
 import crm from '@/assets/images/projects/crm.png'
 import daisy_bots from '@/assets/images/projects/daisy-bots.png'
 import dracardona from '@/assets/images/projects/dracardona.png'
@@ -100,21 +101,55 @@ export const socialLinks: SocialLink[] = [
 ------------- SOBRE MÍ ----------------
 -------------------------------------- */
 
-export type AboutParagraph = {
+export type AboutSegment = {
   text: string
+  href?: string
+  external?: boolean
+}
+
+export type AboutParagraph = {
+  segments: AboutSegment[]
   variant?: 'accent'
 }
 
 export const about: AboutParagraph[] = [
   {
-    text: '¡Hola! Mi nombre es Juan Carlos Trejos, diseño y desarrollo software a la medida. Si quieres analizar los datos de tu empresa y visualizarlos en dashboards que te ayuden a tomar mejores decisiones, te explico las estadísticas de tu negocio y hacemos una interfaz; si tienes un local y quieres vender tu mercancía en línea, hacemos tu tienda virtual; si quieres un sitio para mostrar tu trabajo profesional, lo creamos juntos; si quieres agendar citas para tu consultorio, lo programamos.',
+    segments: [
+      {
+        text: 'Ayudo a empresas a operar mejor con software a la medida: automatizamos procesos, integramos sistemas y convertimos datos dispersos en decisiones. Construimos ',
+      },
+      { text: 'tiendas virtuales', href: 'https://clothing.jcti.xyz', external: true },
+      { text: ', ' },
+      { text: 'portafolios profesionales', href: '#proyectos' },
+      { text: ', ' },
+      { text: 'ERP contables', href: 'https://finances.jcti.xyz', external: true },
+      { text: ', ' },
+      { text: 'CRM', href: 'https://crm.jcti.xyz', external: true },
+      { text: ', ' },
+      {
+        text: 'plataformas de reservas',
+        href: 'https://restaurante.jcti.xyz',
+        external: true,
+      },
+      { text: ', ' },
+      { text: 'portales interactivos', href: 'https://geoportal.jcti.xyz', external: true },
+      { text: ' y aplicaciones móviles, con foco en resultados medibles.' },
+    ],
   },
   {
-    text: 'Básicamente "tú lo imaginas; yo lo hago real".',
+    segments: [
+      {
+        text: 'Tú defines el objetivo de negocio; yo me encargo de la tecnología para lograrlo.',
+      },
+    ],
     variant: 'accent',
   },
   {
-    text: 'Pero más allá de este script ajustado con IA, me gustan las matemáticas, la estadística y sobre todo el arte; me gusta capturar la esencia de las ideas y crear una solución tecnológica que se adapte a tus necesidades.',
+    segments: [
+      {
+        text: 'Trabajo con procesos claros, entregas medibles y acompañamiento después del lanzamiento: análisis, desarrollo, despliegue y soporte, para que tu operación no se detenga.',
+      },
+    ],
   },
 ]
 
@@ -326,12 +361,12 @@ export const projects: Project[] = [
       'Plataforma de respuesta a sismos: mapa colaborativo de reportes de daños, necesidades y ofrecimientos, con envío por app, SMS y voz, deduplicación con IA y nodos ESP32 que operan sin conexión.',
   },
   {
-    name: 'BQ hotels',
-    type: 'Plataforma de reservas',
-    image: bq_hotels,
-    url: 'https://www.bqhoteles.com/es/',
+    name: 'ERP contable',
+    type: 'ERP y contabilidad',
+    image: contabdsi,
+    url: 'https://finances.jcti.xyz',
     description:
-      'Web de reservas para hotel con landings por sección (habitaciones, ofertas y servicios) y un flujo de reserva integrado para consultar disponibilidad y tarifas.',
+      'ERP contable para la gestión financiera: plan de cuentas, terceros y compañías, con asistente contable de IA y migración gradual desde el sistema heredado.',
   },
 ]
 

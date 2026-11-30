@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 
+import logoUnal from '@/assets/logo_unal.png'
 import { navItems, profile, socialLinks } from '@/pages/Home/sources'
 
 const sectionIds = navItems.map(({ id }) => id)
@@ -50,9 +51,16 @@ export const Header = () => {
   return (
     <header className="header">
       <div>
-        <h1 className="header-name">
-          <Link to="/">{profile.name}</Link>
-        </h1>
+        <div className="header-brand">
+          <img
+            className="header-logo"
+            src={logoUnal}
+            alt="Universidad Nacional de Colombia"
+          />
+          <h1 className="header-name">
+            <Link to="/">{profile.name}</Link>
+          </h1>
+        </div>
         <h2 className="header-role">{profile.role}</h2>
         <p className="header-tagline">{profile.tagline}</p>
         <nav className="nav" aria-label="Secciones de la página">
