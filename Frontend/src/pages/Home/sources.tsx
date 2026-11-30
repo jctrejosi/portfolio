@@ -115,24 +115,26 @@ export const about: AboutParagraph[] = [
   {
     segments: [
       {
-        text: 'Ayudo a empresas a operar mejor con software a la medida: automatizamos procesos, integramos sistemas y convertimos datos dispersos en decisiones. Construimos ',
+        text: 'Desarrollo software para empresas que buscan mejorar sus procesos y fortalecer su operación. Diseño y construyo soluciones a la medida, desde ',
       },
-      { text: 'tiendas virtuales', href: 'https://clothing.jcti.xyz', external: true },
+      { text: 'tiendas virtuales', href: 'https://clothing.jcti.xyz/', external: true },
+      { text: ' y ' },
+      { text: 'portafolios profesionales', href: 'https://www.jcti.xyz/#proyectos' },
+      { text: ', hasta ' },
+      { text: 'sistemas ERP contables', href: 'https://finances.jcti.xyz/', external: true },
       { text: ', ' },
-      { text: 'portafolios profesionales', href: '#proyectos' },
-      { text: ', ' },
-      { text: 'ERP contables', href: 'https://finances.jcti.xyz', external: true },
-      { text: ', ' },
-      { text: 'CRM', href: 'https://crm.jcti.xyz', external: true },
+      { text: 'CRM', href: 'https://crm.jcti.xyz/', external: true },
       { text: ', ' },
       {
         text: 'plataformas de reservas',
-        href: 'https://restaurante.jcti.xyz',
+        href: 'https://restaurante.jcti.xyz/',
         external: true,
       },
-      { text: ', ' },
-      { text: 'portales interactivos', href: 'https://geoportal.jcti.xyz', external: true },
-      { text: ' y aplicaciones móviles, con foco en resultados medibles.' },
+      { text: ' y ' },
+      { text: 'portales interactivos', href: 'https://geoportal.jcti.xyz/', external: true },
+      {
+        text: '. También desarrollo aplicaciones móviles e integro sistemas para que la tecnología responda a las necesidades reales de cada negocio.',
+      },
     ],
   },
   {

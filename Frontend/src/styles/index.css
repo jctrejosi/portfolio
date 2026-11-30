@@ -632,7 +632,7 @@ video {
 
 .about-link {
   color: var(--accent-color);
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: underline;
   text-decoration-color: rgb(94 234 212 / 0.4);
   text-underline-offset: 3px;
