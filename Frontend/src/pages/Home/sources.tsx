@@ -324,13 +324,13 @@ export const projects: Project[] = [
       'Ecommerce de moda con catálogo, ofertas y novedades, carrito y compra segura, apoyado en el mismo backend de inventario, pedidos y pagos del ecommerce principal.',
   },
   {
-    name: 'Daisy bots',
-    type: 'Bots de WhatsApp',
+    name: 'Chatbots para WhatsApp e Instagram',
+    type: 'Chatbots',
     image: daisy_bots,
     url: 'https://bot-platform.jcti.xyz',
     embed: false,
     description:
-      'Plataforma para crear y operar bots de WhatsApp: panel web, API y webhooks para automatizar conversaciones, atención al cliente y flujos de mensajería.',
+      'Plataforma para crear y operar chatbots de WhatsApp e Instagram: panel web, API y webhooks para automatizar conversaciones, atención al cliente y flujos de mensajería.',
   },
   {
     name: 'Dra. Camila Cardona',
