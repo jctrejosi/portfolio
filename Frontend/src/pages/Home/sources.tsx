@@ -147,6 +147,13 @@ export const about: AboutParagraph[] = [
   {
     segments: [
       {
+        text: 'Más allá de este script ajustado con IA, me gustan las matemáticas, la estadística y sobre todo el arte; me gusta capturar la esencia de las ideas y crear una solución tecnológica que se adapte a tus necesidades.',
+      },
+    ],
+  },
+  {
+    segments: [
+      {
         text: 'Trabajo con procesos claros, entregas medibles y acompañamiento después del lanzamiento: análisis, desarrollo, despliegue y soporte, para que tu operación no se detenga.',
       },
     ],
