@@ -92,7 +92,6 @@ export const socialLinks: SocialLink[] = [
     url: 'https://www.instagram.com/jcti_jk/',
     Icon: FaInstagram,
     external: true,
-    hidden: true,
   },
   { label: 'Email', url: 'mailto:jctrejosi@unal.edu.co', Icon: FaEnvelope, hidden: true },
 ]
