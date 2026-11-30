@@ -818,13 +818,18 @@ video {
   align-items: center;
   gap: 0.375rem;
   margin-top: 0.75rem;
-  padding: 0;
-  border: 0;
-  background: none;
-  font: inherit;
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--accent-color);
+}
+
+.service-card-button {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
   cursor: pointer;
 }
 
@@ -834,8 +839,8 @@ video {
   transition: transform var(--transition-fast);
 }
 
-.service-more:hover .service-more-icon,
-.service-more:focus-visible .service-more-icon {
+.list-item:hover .service-more-icon,
+.list-item:focus-within .service-more-icon {
   transform: translateX(0.25rem);
 }
 

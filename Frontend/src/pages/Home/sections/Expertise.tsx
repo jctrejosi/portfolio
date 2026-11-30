@@ -26,16 +26,18 @@ export const Expertise = () => {
               <div className="item-content">
                 <h3 className="item-title">{title}</h3>
                 <p className="item-text">{description}</p>
-                <button
-                  type="button"
-                  className="service-more"
-                  onClick={() => setActiveService(service)}
-                  aria-haspopup="dialog"
-                >
+                <span className="service-more" aria-hidden="true">
                   Ver más
                   <ArrowRightIcon className="service-more-icon" />
-                </button>
+                </span>
               </div>
+              <button
+                type="button"
+                className="service-card-button"
+                aria-label={`Ver más sobre ${title}`}
+                aria-haspopup="dialog"
+                onClick={() => setActiveService(service)}
+              />
             </li>
           )
         })}
