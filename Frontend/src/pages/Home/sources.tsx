@@ -324,13 +324,13 @@ export const projects: Project[] = [
       'Ecommerce de moda con catálogo, ofertas y novedades, carrito y compra segura, apoyado en el mismo backend de inventario, pedidos y pagos del ecommerce principal.',
   },
   {
-    name: 'Chatbots para WhatsApp e Instagram',
-    type: 'Chatbots',
-    image: daisy_bots,
-    url: 'https://bot-platform.jcti.xyz',
+    name: 'ERP contable',
+    type: 'ERP y contabilidad',
+    image: contabdsi,
+    url: 'https://finances.jcti.xyz',
     embed: false,
     description:
-      'Plataforma para crear y operar chatbots de WhatsApp e Instagram: panel web, API y webhooks para automatizar conversaciones, atención al cliente y flujos de mensajería.',
+      'ERP contable para la gestión financiera: plan de cuentas, terceros y compañías, con asistente contable de IA y migración gradual desde el sistema heredado.',
   },
   {
     name: 'Dra. Camila Cardona',
@@ -339,6 +339,15 @@ export const projects: Project[] = [
     url: 'https://dracardona.co',
     description:
       'Sitio de reservas para consultorio odontológico: agenda de citas para pacientes, selección de servicios y panel de administración para el equipo del consultorio.',
+  },
+  {
+    name: 'Chatbots para WhatsApp e Instagram',
+    type: 'Chatbots',
+    image: daisy_bots,
+    url: 'https://bot-platform.jcti.xyz',
+    embed: false,
+    description:
+      'Plataforma para crear y operar chatbots de WhatsApp e Instagram: panel web, API y webhooks para automatizar conversaciones, atención al cliente y flujos de mensajería.',
   },
   {
     name: 'Restaurantes',
@@ -382,15 +391,6 @@ export const projects: Project[] = [
     embed: false,
     description:
       'Web de reservas para hotel con landings por sección (habitaciones, ofertas y servicios) y un flujo de reserva integrado para consultar disponibilidad y tarifas.',
-  },
-  {
-    name: 'ERP contable',
-    type: 'ERP y contabilidad',
-    image: contabdsi,
-    url: 'https://finances.jcti.xyz',
-    embed: false,
-    description:
-      'ERP contable para la gestión financiera: plan de cuentas, terceros y compañías, con asistente contable de IA y migración gradual desde el sistema heredado.',
   },
 ]
 
