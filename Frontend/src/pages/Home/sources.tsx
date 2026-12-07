@@ -115,32 +115,39 @@ export const about: AboutParagraph[] = [
   {
     segments: [
       {
-        text: 'Desarrollo software para empresas que buscan mejorar sus procesos y fortalecer su operación. Diseño y construyo soluciones a la medida, desde ',
+        text: 'Ofrezco soluciones tecnológicas para pequeñas y medianas empresas que buscan modernizar sus operaciones, optimizar recursos, mejorar su gestión y ampliar sus oportunidades comerciales. Desarrollo e implemento herramientas que permiten digitalizar procesos empresariales, gestionar operaciones, automatizar tareas y fortalecer la presencia de los negocios en el entorno digital.',
       },
-      { text: 'tiendas virtuales', href: 'https://clothing.jcti.xyz/', external: true },
-      { text: ' y ' },
-      { text: 'portafolios profesionales', href: 'https://www.jcti.xyz/#proyectos' },
-      { text: ', hasta ' },
-      { text: 'sistemas ERP contables', href: 'https://finances.jcti.xyz/', external: true },
-      { text: ', ' },
-      { text: 'CRM', href: 'https://crm.jcti.xyz/', external: true },
+    ],
+  },
+  {
+    segments: [
+      { text: 'Cuento con un portafolio de soluciones que incluye ' },
+      { text: 'sistemas ERP y contables', href: 'https://finances.jcti.xyz/', external: true },
       { text: ', ' },
       {
-        text: 'plataformas de reservas',
+        text: 'plataformas de comercio electrónico',
+        href: 'https://clothing.jcti.xyz/',
+        external: true,
+      },
+      { text: ', ' },
+      {
+        text: 'sistemas de reservas (booking)',
         href: 'https://restaurante.jcti.xyz/',
         external: true,
       },
-      { text: ' y ' },
-      { text: 'portales interactivos', href: 'https://geoportal.jcti.xyz/', external: true },
+      { text: ', ' },
+      { text: 'CRM', href: 'https://crm.jcti.xyz/', external: true },
+      { text: ', ' },
+      { text: 'aplicaciones web y móviles', href: 'https://www.jcti.xyz/#proyectos' },
       {
-        text: '. También desarrollo aplicaciones móviles e integro sistemas para que la tecnología responda a las necesidades reales de cada negocio.',
+        text: ', entre otras herramientas empresariales. Estas soluciones pueden contratarse e implementarse según las necesidades de cada negocio, mediante licencias, suscripciones SaaS o desarrollos personalizados.',
       },
     ],
   },
   {
     segments: [
       {
-        text: 'Acompaño cada proyecto desde el análisis de las necesidades hasta su puesta en marcha, incluyendo desarrollo, despliegue y soporte. Busco que cada solución sea funcional, fácil de mantener y que se adapte al ritmo de trabajo de la empresa.',
+        text: 'También ofrezco servicios de integración, adaptación y desarrollo de software a la medida, acompañando a cada empresa desde la identificación de sus necesidades hasta la implementación y puesta en marcha de sus soluciones tecnológicas.',
       },
     ],
   },
